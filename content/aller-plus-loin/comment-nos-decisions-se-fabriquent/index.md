@@ -3,7 +3,7 @@ title: 2/3 - Comment nos décisions se fabriquent
 date: 2026-08-11
 lastmod: 2026-10-18
 showDateUpdated: true
-description: On peut connaître les risques, avoir de l’expérience et disposer de bons outils, sans pour autant prendre la bonne décision.
+description: Les mécanismes de la décision en ski de randonnée
 summary: On peut connaître les risques, avoir de l’expérience et disposer de bons outils, sans pour autant prendre la bonne décision.
 tags:
 weight:

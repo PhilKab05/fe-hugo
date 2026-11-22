@@ -2,7 +2,7 @@
 title: Gérer le risque ou cultiver la prudence ?
 date: 2026-10-25
 draft: false
-description: Le risque zéro n’existe pas. Et alors ?
+description: "Gérer le risque en ski de rando : les outils ne suffisent pas"
 tags:
 showDateUpdated: true
 weight:

@@ -3,7 +3,7 @@ title: Copiloter
 date: 2024-02-17
 lastmod: 2026-10-02
 draft: false
-description: Pendant la sortie, chacun contribue à la vigilance du groupe.
+description: Comment gérer sa sortie en ski de randonnée
 showDateUpdated: true
 summary: Pendant la sortie, chacun contribue à la vigilance du groupe.
 coverCaption: Là, on va rejoindre la piste forestière - On profite de la pause pour refaire un point

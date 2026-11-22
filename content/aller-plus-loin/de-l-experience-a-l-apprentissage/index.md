@@ -3,7 +3,7 @@ title: 3/3 - De l’expérience à l’apprentissage
 date: 2026-09-27
 lastmod: 2026-10-27
 showDateUpdated: true
-description: "De l'expérience à l'apprentissage : comment on progresse et comment on évite de reproduire indéfiniment les mêmes erreurs"
+description: "Ski de randonnée : de l'expérience à l'apprentissage. Comment on progresse et comment on évite de reproduire indéfiniment les mêmes erreurs"
 summary: Comment on progresse et comment on évite de reproduire indéfiniment les mêmes erreurs
 weight:
 favori: true

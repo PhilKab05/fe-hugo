@@ -1,6 +1,6 @@
 ---
 title: Comment faire ?
-description: Les quatre étapes du Faire ensemble se complètent. La préparation donne des repères ; le briefing permet de s'accorder ; sur le terrain, le groupe reste attentif à ce qui change ; au retour, il apprend de ce qu'il a vécu.
+description: "Sortie ski de randonnée : comment préparer, comment faire un briefing, comment rester vigilant sur le terrain, comment faire un débriefing"
 date: 2025-12-14
 showDate: true
 lastmod: 2026-11-14

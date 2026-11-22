@@ -2,7 +2,7 @@
 title: Préparer ensemble
 date: 2024-02-12
 draft: false
-description: Préparer une sortie, c'est construire un projet commun et se préparer à l'adapter.
+description: Comment préparer une sortie en ski de randonnée
 lastmod: 2026-10-02
 showDateUpdated: true
 summary: "La veille : construire un projet commun et se préparer à l'adapter."

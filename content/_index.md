@@ -1,6 +1,6 @@
 ---
 title: Faire ensemble
-description: "En montagne hivernale, et en particulier en ski de randonnée, Faire ensemble propose une démarche simple et adaptable, accessible à tous, pour donner une place à la vigilance collective, à travers quatre étapes qui accompagnent la sortie, de sa préparation au retour d’expérience. Préparer, observer, décider et apprendre : faisons de la vigilance une affaire collective"
+description: En montagne hivernale, et en particulier en ski de randonnée, Faire ensemble propose une démarche simple et adaptable, accessible à tous, pour préparer, observer, décider et apprendre.
 showRecent: true
 ---
 {{< lead >}}

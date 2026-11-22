@@ -3,7 +3,7 @@ title: Foire aux questions
 date: 2025-12-07
 lastmod: 2026-10-08
 showDateUpdated: true
-description: Foire aux questions
+description: "Ski de randonnée : Foire aux questions sur le Faire ensemble"
 summary: On essaye de répondre à quelques questions. Vous en avez d'autres ?
 showPagination: false
 ---

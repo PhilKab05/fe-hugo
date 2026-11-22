@@ -3,7 +3,7 @@ title: Apprendre à décider en montagne
 date: 2026-11-09
 lastmod: 2026-10-08
 showDateUpdated: false
-description: Décider, c'est avant tout construire une compréhension de la situation pour adapter nos actions.
+description: Apprendre à décider en ski de randonnée
 summary: Décider, c'est avant tout construire une compréhension de la situation pour adapter nos actions.
 weight:
 draft: false

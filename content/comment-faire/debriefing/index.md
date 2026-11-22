@@ -2,7 +2,7 @@
 title: Débriefer et apprendre
 date: 2024-02-19
 draft: false
-description: "Une sortie ne s'arrête pas au retour : prendre le temps d'en parler permet de mieux comprendre ce que nous avons vécu et de préparer les sortie suivantes."
+description: Comment faire un débriefing en ski de randonnée
 showDateUpdated: true
 summary: Au retour, prendre le temps d'en parler permet de mieux comprendre ce qu'on a vécu et de préparer les sorties suivantes.
 coverCaption: Au retour de Côte Belle. "Merci de m'avoir attendue...", "Ah, c'est ça le Faire ensemble 😀"

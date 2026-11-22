@@ -3,7 +3,7 @@ title: "1/3 - Faire groupe : la vigilance se construit ensemble"
 date: 2025-12-11
 lastmod: 2026-10-08
 showDateUpdated: true
-description: Un groupe compétent n’est pas forcément  vigilant
+description: "Ski de randonnée : l'intérêt d'une approche collective et partagée"
 summary: Un groupe compétent n’est pas forcément  vigilant
 weight:
 favori: true

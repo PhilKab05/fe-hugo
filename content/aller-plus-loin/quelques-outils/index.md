@@ -3,7 +3,7 @@ title: Quelques outils
 date: 2025-02-03
 lastmod: 2026-01-28
 showDateUpdated: true
-description: Quelques outils, pour les 4 étapes du Faire ensemble, de la préparation au débriefing
+description: Quelques outils, pour le ski de randonnée, de la préparation au débriefing
 summary: Quelques outils, pour les 4 étapes du Faire ensemble, de la préparation au débriefing
 weight:
 favori: true

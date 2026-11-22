@@ -2,7 +2,7 @@
 title: À propos
 date: 2026-09-03
 draft: false
-description: L'origine de la démarche et le projet.
+description: "Faire ensemble en ski de randonnée : le projet"
 showPagination: false
 ---
 ## L’origine du projet

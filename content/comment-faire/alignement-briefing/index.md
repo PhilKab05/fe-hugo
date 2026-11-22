@@ -2,7 +2,7 @@
 title: S'accorder avant de partir
 date: 2024-02-13
 draft: false
-description: Avant de partir, prenons quelques minutes pour nous accorder sur le projet et sur l'état du groupe.
+description: Comment faire un briefing en ski de randonnée
 showDateUpdated: true
 summary: Prenons quelques minutes pour nous accorder sur le projet et sur l'état du groupe.
 coverCaption: "Départ pour le dos de Chameau. Météo perso : tout le monde est en forme aujourd'hui"
