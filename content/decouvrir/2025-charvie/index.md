@@ -5,7 +5,6 @@ description: "Sortie ski de rando CAF Embrun en mode Faire ensemble"
 summary: "Une boucle un peu longue : il faut tenir le rythme"
 coverAlt: "xxxxx"
 coverCaption: "Le choix de la destination est collectif. Sacré challenge !"
-# tags: ["shortcodes", "privacy", "sample", "gist", "twitter", "youtube", "vimeo"]
 weight: 10
 ---
 Deux belles journées dans le Briançonnais et 2 grandes boucles.

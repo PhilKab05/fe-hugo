@@ -5,7 +5,6 @@ description: "A brief description of Rich Content"
 summary: "Faire ensemble, ça marche aussi pour les courses d'alpinisme :thumbs_up:"
 coverAlt: "xxxxx"
 coverCaption: "Nous voilà partis pour les arêtes de la Bruyère"
-# tags: ["shortcodes", "privacy", "sample", "gist", "twitter", "youtube", "vimeo"]
 weight: 40
 ---
 Faire ensemble, ça marche aussi pour l'alpi. Les vigilances sont différentes, mais les comportements et les étapes restent valables.

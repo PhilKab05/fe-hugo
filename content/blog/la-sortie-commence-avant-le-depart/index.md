@@ -3,7 +3,6 @@ title: La sortie commence avant le départ
 date: 2026-04-20
 draft: false
 description: "Préparation d'une sortie ski de randonnée : ensemble et à distance"
-tags:
 showDateUpdated: true
 weight:
 summary: Comment je prépare une sortie avec le groupe, avant même de se retrouver.

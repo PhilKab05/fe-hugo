@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://www.faire-ensemble.org/sitemap.xml

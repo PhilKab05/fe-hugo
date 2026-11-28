@@ -12,7 +12,7 @@ Préparer, observer, décider et apprendre : faisons de la prudence une affaire 
 En montagne, les connaissances techniques et les outils nous aident à comprendre les situations. Mais la vigilance se construit aussi dans notre manière de partager nos observations, d'accueillir les doutes et de questionner nos décisions.
 
 {{< alert "circle-info">}}
-**Faire ensemble propose des pratiques simples et adaptables pour que chacun puisse contribuer à la vigilance du groupe**, quels que soient son expérience et sa connaissance des outils. La démarche accompagne les quatre temps d'une sortie : préparer ensemble, s'accorder avant le départ, copiloter sur le terrain et débriefer pour apprendre.
+**Faire ensemble propose des pratiques simples et adaptables pour que chacun puisse contribuer à la vigilance du groupe**, quelles que soient son expérience et sa connaissance des outils. La démarche accompagne les quatre temps d'une sortie : préparer ensemble, s'accorder avant le départ, copiloter sur le terrain et débriefer pour apprendre.
 {{< /alert >}}
 
 Faire ensemble n'est pas une méthode supplémentaire d'évaluation ou de gestion des risques. Les outils et les connaissances techniques restent indispensables, mais ils ne suffisent pas : la prudence se construit aussi dans les échanges et l'attention que nous nous portons collectivement.
