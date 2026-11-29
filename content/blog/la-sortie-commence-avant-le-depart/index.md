@@ -6,7 +6,7 @@ description: "Préparation d'une sortie ski de randonnée : ensemble et à dista
 showDateUpdated: true
 weight:
 summary: Comment je prépare une sortie avec le groupe, avant même de se retrouver.
-lastmod: 2026-11-17
+lastmod: 2026-11-26
 ---
 {{<lead>}}
 Comment je prépare une sortie avec le groupe, avant même de se retrouver.
@@ -20,7 +20,7 @@ Voilà comment je procède.
 
 ## 1. Annoncer la sortie
 
-Dans l’annonce club[^1], en général 2 à 4 jours avant la sortie, je précise que la sortie se déroulera en mode _Faire ensemble_, avec un lien vers la [page de découverte]({{< ref "decouvrir" >}}) (c'est la page "découvrir" de ce site.)
+Dans l’annonce club[^1], en général 2 à 4 jours avant la sortie, je précise que la sortie se déroulera en mode _Faire ensemble_, avec un lien vers la  <a href="/docs/notice-decouverte-participants-v1.pdf" target="_blank" rel="noopener">notice découverte participants</a>.
 [^1]: Hier par mail et aujourd'hui avec l'application SORTIES CLUB accessible via le portail FFCAM. Le CAF Embrun est un club *en* montagne. On ne prévoit pas de programme pour la saison longtemps à l'avance, mais on propose des sorties "au fil de l'eau", selon la disponibilité des encadrants et quand les conditions sont bonnes.
 
 Les personnes intéressées peuvent découvrir le principe avant de s’inscrire. Pas de surprise le jour du départ ; chacun sait à quoi s’attendre.

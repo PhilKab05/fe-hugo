@@ -78,6 +78,8 @@ Pour le leader/encadrant et pour les participants, les pratiques du Faire ensemb
 - ouvrir la préparation aux participants lors de la sortie suivante
 - travailler ensuite sur les échanges et le droit au doute
 - etc
+
+Voir la <a href="/docs/notice-decouverte-participants-v1.pdf" target="_blank" rel="noopener">Notice découverte participants</a>
 {{%/cadre%}}
 
 
