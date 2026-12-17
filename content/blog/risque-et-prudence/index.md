@@ -6,7 +6,7 @@ description: "Gérer le risque en ski de rando : les outils ne suffisent pas"
 showDateUpdated: true
 weight:
 summary: Le risque zéro n’existe pas. Et alors ?
-new: true
+new: false
 ---
 {{<lead>}}Le risque zéro n’existe pas. Et alors ?{{</lead>}}
 
